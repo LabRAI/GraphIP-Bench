@@ -2,7 +2,7 @@
 
 # GraphIP-Bench
 
-### How Hard Is It to Steal a Graph Neural Network, and Can We Stop It?
+### How Hard Is It to Extract a Graph Neural Network, and Can We Stop It?
 
 **A unified benchmark and library for evaluating model-extraction attacks and ownership defenses on graph neural networks under a single reproducible black-box protocol.**
 
